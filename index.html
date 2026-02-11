@@ -1,0 +1,182 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Untuk Kamu 🤍</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --maroon:#7b2d3b;
+      --pink:#f6c1cc;
+      --cream:#fff6ea;
+      --dark:#2c1a1d;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:'Poppins',sans-serif;
+      background:linear-gradient(180deg,var(--cream),#fde9ef);
+      color:var(--dark);
+      scroll-behavior:smooth;
+    }
+    section{
+      min-height:100vh;
+      padding:80px 20px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+    }
+    .card{
+      background:rgba(255,255,255,0.75);
+      backdrop-filter:blur(8px);
+      border-radius:20px;
+      padding:40px;
+      max-width:800px;
+      box-shadow:0 20px 40px rgba(0,0,0,0.08);
+      animation:fadeUp 1.2s ease forwards;
+    }
+    h1,h2{
+      font-family:'Playfair Display',serif;
+      color:var(--maroon);
+    }
+    h1{font-size:2.6rem}
+    h2{font-size:2.1rem}
+    p{
+      font-size:1rem;
+      line-height:1.8;
+    }
+    .hint{
+      margin-top:30px;
+      font-size:0.9rem;
+      opacity:0.7;
+    }
+    .btn{
+      display:inline-block;
+      margin-top:30px;
+      padding:12px 28px;
+      border-radius:50px;
+      background:var(--maroon);
+      color:#fff;
+      text-decoration:none;
+      transition:all .3s ease;
+    }
+    .btn:hover{
+      background:#5e202c;
+      transform:translateY(-2px);
+    }
+    .memory{
+      margin:20px 0;
+      padding:20px;
+      border-left:4px solid var(--pink);
+      background:#fff;
+      border-radius:12px;
+      text-align:left;
+    }
+    .secret{
+      display:none;
+      animation:fadeUp 1s ease forwards;
+    }
+    footer{
+      padding:40px 20px;
+      text-align:center;
+      font-size:0.85rem;
+      opacity:0.6;
+    }
+    @keyframes fadeUp{
+      from{opacity:0;transform:translateY(30px)}
+      to{opacity:1;transform:translateY(0)}
+    }
+  </style>
+</head>
+<body><!-- OPENING --><section id="opening">
+  <div class="card">
+    <h1>Hei, kamu 🤍</h1>
+    <p>
+      Ada satu ruang kecil di internet yang dibuat pelan‑pelan,
+      dengan senyum kecil dan ingatan sederhana.
+      Ruang ini tidak besar, tapi hangat.
+      Dan… hanya ditujukan untuk satu orang.
+    </p>
+    <a href="#story" class="btn">Masuk perlahan</a>
+    <div class="hint">scroll pelan, nikmati tiap bagian</div>
+  </div>
+</section><!-- STORY --><section id="story">
+  <div class="card">
+    <h2>Cerita Kita, Versi Jujur</h2>
+    <p>
+      Semua berawal dari hal sederhana. Obrolan yang tidak direncanakan,
+      tawa kecil yang muncul tanpa sadar, dan rasa nyaman yang tumbuh
+      tanpa permisi.
+    </p>
+    <p>
+      Tidak selalu mulus, tidak selalu romantis seperti film,
+      tapi justru di situlah hangatnya.
+      Kita belajar saling mengerti, pelan‑pelan, dengan cara masing‑masing.
+    </p>
+    <a href="#moments" class="btn">Lanjutkan</a>
+  </div>
+</section><!-- MOMENTS --><section id="moments">
+  <div class="card">
+    <h2>Hal‑Hal Kecil yang Diam‑Diam Berarti</h2><div class="memory">Cara kamu tertawa saat hal receh — itu selalu menular.</div>
+<div class="memory">Obrolan larut malam tentang hal random yang entah kenapa terasa penting.</div>
+<div class="memory">Momen diam bersama, tanpa banyak kata, tapi rasanya cukup.</div>
+
+<p style="margin-top:30px">
+  Tidak semua kenangan harus besar.
+  Beberapa justru tinggal lama karena sederhana.
+</p>
+
+<a href="#notes" class="btn">Ada catatan kecil</a>
+
+  </div>
+</section><!-- NOTES --><section id="notes">
+  <div class="card">
+    <h2>Hal Tentang Kamu (yang Mungkin Kamu Tidak Sadari)</h2>
+    <p>
+      Kamu punya cara sendiri untuk peduli.
+      Tidak selalu dengan kata manis,
+      tapi lewat hal kecil yang konsisten.
+    </p>
+    <p>
+      Kamu juga keras kepala (sedikit),
+      tapi justru itu yang bikin kamu jadi… kamu.
+      Dan anehnya, itu disukai.
+    </p>
+    <p>
+      Terima kasih sudah jadi versi dirimu sendiri.
+      Itu sudah lebih dari cukup.
+    </p>
+    <a href="#surprise" class="btn">Ada satu hal lagi…</a>
+  </div>
+</section><!-- SURPRISE --><section id="surprise">
+  <div class="card">
+    <h2>Tunggu sebentar ✨</h2>
+    <p>Tekan tombol di bawah ini, tapi hanya kalau kamu sudah sampai sejauh ini.</p>
+    <button class="btn" onclick="openSecret()">Buka kejutan</button><div class="secret" id="secretBox">
+  <h2 style="margin-top:40px">Untuk Hari Ini, dan Hari‑Hari Nanti</h2>
+  <p>
+    Terima kasih sudah hadir.
+    Terima kasih sudah bertahan.
+    Terima kasih sudah memilih untuk tetap tinggal.
+  </p>
+  <p>
+    Semoga ke depan kita tetap bisa tertawa,
+    belajar,
+    dan tumbuh — tanpa harus sempurna.
+  </p>
+  <p>
+    Selamat Hari Valentine 🤍
+    Ini bukan janji besar, hanya harapan yang tulus.
+  </p>
+</div>
+
+  </div>
+</section><footer>
+  Dibuat dengan niat baik, senyum kecil, dan perasaan hangat.
+</footer><script>
+  function openSecret(){
+    document.getElementById('secretBox').style.display='block';
+  }
+</script></body>
+</html>
